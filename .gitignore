@@ -1,0 +1,8 @@
+bg.png
+__pycache__
+weights
+output
+test_image.jpg
+.pylintrc
+dist
+build
